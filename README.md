@@ -141,4 +141,4 @@ Found a wrong function, a bad suggestion or a checker false positive? Open an is
 
 ## License
 
-The skill's own files (scripts, docs, template) are under the [MIT License](LICENSE). The generated indexes list names, signatures and file locations from the [PulsarFW](https://github.com/PulsarFW) repositories, which are free to use under the Pulsar Framework License. This project is a free community tool. It is not made by, or affiliated with, the Pulsar Framework team.
+The skill's own files (scripts, docs, template) are under the [MIT License](LICENSE). The generated indexes list names, signatures and file locations from the [PulsarFW](https://github.com/PulsarFW) repositories, which are free to use under the Pulsar Framework License. It's made by a Pulsar Framework developer as a free tool for the community, and lives outside the official PulsarFW resource repositories.

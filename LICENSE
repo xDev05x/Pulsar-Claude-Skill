@@ -23,5 +23,5 @@ SOFTWARE.
 The generated files in references/ (api-index.md, api-names.json, names-index.md,
 upstream-files.json) list names, signatures and file locations taken from the
 PulsarFW repositories (https://github.com/PulsarFW), which are distributed under
-the Pulsar Framework License. This project is not affiliated with the Pulsar
-Framework team.
+the Pulsar Framework License. This skill is maintained separately from the
+official PulsarFW resource repositories.
