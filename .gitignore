@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+# server profiles are never stored here, but just in case an old version wrote one:
+references/local/
+.DS_Store
+Thumbs.db

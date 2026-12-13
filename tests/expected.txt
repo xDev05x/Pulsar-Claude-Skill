@@ -1,0 +1,45 @@
+bad_resource M001 fxmanifest.lua:0
+bad_resource M002 fxmanifest.lua:0
+bad_resource M003 fxmanifest.lua:0
+bad_resource M004 fxmanifest.lua:0
+bad_resource P001 client/main.lua:6
+bad_resource P002 client/main.lua:7
+bad_resource P003 client/main.lua:5
+bad_resource P004 client/main.lua:4
+bad_resource P010 server/main.lua:1
+bad_resource P020 client/main.lua:1
+bad_resource P021 server/main.lua:3
+bad_resource P030 server/main.lua:7
+bad_resource P040 server/main.lua:10
+bad_resource P041 server/main.lua:11
+bad_resource P050 client/main.lua:8
+bad_resource P051 client/main.lua:9
+bad_resource P051 server/main.lua:12
+bad_resource P052 client/main.lua:13
+bad_resource P053 client/main.lua:10
+lua55: bad_resource L001 client/main.lua:16
+lua55: bad_resource L002 client/main.lua:19
+lua55: bad_resource M001 fxmanifest.lua:0
+lua55: bad_resource M002 fxmanifest.lua:0
+lua55: bad_resource M003 fxmanifest.lua:0
+lua55: bad_resource M004 fxmanifest.lua:0
+lua55: bad_resource P001 client/main.lua:6
+lua55: bad_resource P002 client/main.lua:7
+lua55: bad_resource P003 client/main.lua:5
+lua55: bad_resource P004 client/main.lua:4
+lua55: bad_resource P010 server/main.lua:1
+lua55: bad_resource P020 client/main.lua:1
+lua55: bad_resource P021 server/main.lua:3
+lua55: bad_resource P030 server/main.lua:7
+lua55: bad_resource P040 server/main.lua:10
+lua55: bad_resource P041 server/main.lua:11
+lua55: bad_resource P050 client/main.lua:8
+lua55: bad_resource P051 client/main.lua:9
+lua55: bad_resource P051 server/main.lua:12
+lua55: bad_resource P052 client/main.lua:13
+lua55: bad_resource P053 client/main.lua:10
+lua55: lua55_cases L001 server.lua:10
+lua55: lua55_cases L001 server.lua:18
+lua55: lua55_cases L001 server.lua:2
+lua55: lua55_cases L001 server.lua:25
+lua55: lua55_cases L002 server.lua:27
